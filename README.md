@@ -378,6 +378,12 @@ $\color{#8b7ee0}{\text{𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘺𝘰𝘶 𝘢𝘳𝘦 �
 $\color{#796cd9}{\text{𝘣𝘦𝘴𝘵 𝘧𝘳𝘪𝘦𝘯𝘥 𝘐 𝘤𝘢𝘯 𝘣𝘦 𝘵𝘰 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘴 𝘮𝘶𝘤𝘩 𝘢𝘴 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘢𝘳𝘦 𝘢𝘮𝘢𝘻𝘪𝘯𝘨 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘵𝘰 𝘮𝘦. 𝘐 𝘮𝘶𝘴𝘵 𝘵𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘱𝘳𝘦𝘴𝘦𝘯𝘤𝘦}}$
 $\color{#655dc7}{\text{𝘵𝘰 𝘮𝘦 𝘢𝘯𝘥 𝘵𝘰 𝘦𝘢𝘤𝘩𝘰𝘵𝘩𝘦𝘳 𝘢𝘴 𝘸𝘦𝘭𝘭, 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢𝘭𝘭, 𝘴𝘰 𝘮𝘶𝘤𝘩. 𝘔𝘢𝘺 𝘨𝘰𝘰𝘥 𝘧𝘰𝘳𝘵𝘶𝘯𝘦 𝘤𝘰𝘮𝘦 𝘺𝘰𝘶𝘳 𝘸𝘢𝘺 𝘧𝘰𝘳 𝘺𝘰𝘶𝘳 𝘬𝘪𝘯𝘥𝘯𝘦𝘴𝘴. — 𝘺𝘰𝘶𝘳 𝘵𝘸𝘰 𝘵𝘪𝘮𝘦}}$
 
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗱𝗮𝗻𝗱𝘆𝗰𝘂𝘀𝗱𝗮𝗻𝗰𝗶𝗳𝗲𝗿](https://github.com/dandycusdancifer) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐬𝐨𝐥𝐬}}$
+
+$\color{#e0c9ff}{\text{𝘩𝘪 𝘴𝘦𝘭𝘧 𝘺𝘰𝘶'𝘳𝘦 𝘴𝘰 𝘴𝘰 𝘤𝘶𝘵𝘦 𝘱𝘭𝘴 𝘥𝘰𝘯'𝘵 𝘤𝘰𝘮𝘣𝘶𝘴𝘵}}$
+$\color{#ccbfff}{\text{it is i, the most powerful, strongest being of all}}$
+$\color{#afa4f5}{\text{ponytown command u to bow down to me, peasants}}$
+
 <div align="center">
 
   <img src="tumblr_02d043fbace78ea0a4dcde52be6ccf1b_7072f555_2048.webp">
@@ -385,4 +391,4 @@ $\color{#655dc7}{\text{𝘵𝘰 𝘮𝘦 𝘢𝘯𝘥 𝘵𝘰 𝘦𝘢𝘤𝘩�
 
   <img src="https://file.garden/ade0uRrc7hT3IuzM/2854a0fb2f212883bbe733a2db09a87e.gif" width="850" height="150">
 
-𝐋𝐀𝐒𝐓 𝐋𝐎𝐆: *November. 12, 2026*
+𝐋𝐀𝐒𝐓 𝐋𝐎𝐆: *December. 10, 2026*
