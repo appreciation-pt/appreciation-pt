@@ -387,6 +387,7 @@ $\color{#afa4f5}{\text{ponytown command u to bow down to me, peasants}}$
 $\color{#f6f0ff}{\text{♡︎}}$ [𝘀𝘄𝗲𝗲𝘁𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻](https://github.com/sweetprecision), [𝗮𝗻𝗴𝗲𝗹𝗶𝗰𝗿𝟬𝘁](https://github.com/angelicr0t) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗖𝗵𝗮𝗻𝗰𝗲𝗜𝗻𝗠𝘆𝗕𝗲𝗱](https://github.com/ChanceInMyBed)
 
 $\color{#e0c9ff}{\text{𝘛𝘺 𝘧𝘰𝘳 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘭𝘪𝘨𝘩𝘵𝘦𝘯𝘪𝘯𝘨 𝘶𝘱 𝘮𝘺 𝘮𝘰𝘰𝘥 𝘐’𝘭𝘭 𝘢𝘭𝘸𝘢𝘺 𝘳𝘦𝘮𝘦𝘮𝘣𝘦𝘳 𝘪𝘵 𝘧𝘳𝘰𝘮 𝘺𝘰𝘶 𝘵𝘸𝘰 𝘩𝘦𝘩.}}$
+
 $\color{#ccbfff}{\text{𝘚𝘰𝘳𝘳𝘺 𝘧𝘰𝘳 𝘮𝘺 𝘶𝘴𝘶𝘢𝘭 𝘮𝘰𝘰𝘥𝘴 𝘵𝘩𝘪𝘰 𝘪𝘮 𝘳𝘦𝘢𝘭𝘭𝘺 𝘵𝘳𝘺𝘪𝘯 𝘣𝘦𝘴𝘵 :𝘱 𝘛𝘏𝘈𝘕𝘒 𝘠𝘖𝘜.ᐟ.ᐟ}}$
 
 $\color{#f6f0ff}{\text{♡︎}}$ [𝗕𝗜𝗣𝗛𝟯𝗡𝗬𝗟](https://github.com/BIPH3NYL) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐌𝐢𝐦𝐢}}$ ([𝗧𝗵𝗲𝗮𝗺𝗼𝘂𝗻𝘁𝗼𝗳𝘁𝗲𝗮𝗿𝘀𝗶𝘃𝗲𝘂𝗻𝘀𝗵𝗲𝗱](https://github.com/Theamountoftearsiveunshed))
