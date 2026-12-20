@@ -415,6 +415,12 @@ $\color{#f6f0ff}{\text{♡︎}}$
 
 $\color{#e0c9ff}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘮𝘦𝘢𝘯 𝘢 𝘭𝘰𝘵 𝘵𝘰 𝘮𝘦, 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘴𝘰 𝘴𝘰 𝘮𝘶𝘤𝘩 <33}}$ $\color{#ccbfff}{\text{𝘪𝘵'𝘴 𝘢𝘭𝘭 𝘴𝘢𝘭𝘮𝘰𝘯, 𝘱𝘦𝘱𝘴𝘪, 𝘵𝘢𝘯𝘨𝘦𝘳𝘪𝘯𝘦𝘴 𝘢𝘯𝘥 𝘪𝘤𝘦 𝘱𝘰𝘱𝘴 𝘸𝘩𝘦𝘯 𝘸𝘦'𝘳𝘦 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳}}$
 
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬](https://github.com/R0DRICK-HEFFLEY) — [𝗱𝗺𝘂𝘁𝘁𝟳](https://github.com/dmutt7) — [𝗯𝗲𝗮𝗻𝗲𝗹𝗹𝗶](https://github.com/beanelli) — [𝗿𝘃𝘀𝘀𝗲𝗜𝗜](https://github.com/rvssell) — [𝗦𝘁𝗮𝗿𝗡𝗲𝗹𝗹𝗶𝟭𝟮𝟮𝟲](https://github.com/StarNelli1226) — [𝗮𝗲𝘁𝗵𝟯𝗿𝗿](https://github.com/aeth3rr) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝐋𝐚𝐧𝐝𝐨!](https://github.com/landorable)
+
+$\color{#e0c9ff}{\text{𝘛𝘩𝘦 𝘤𝘰𝘰𝘭𝘦𝘴𝘵 𝘍1 𝘨𝘢𝘯𝘨! 𝘓𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘣𝘶𝘥𝘥𝘪𝘦𝘴! ♡}}$
+
+
+
 <div align="center">
 
   <img src="tumblr_02d043fbace78ea0a4dcde52be6ccf1b_7072f555_2048.webp">
@@ -422,4 +428,4 @@ $\color{#e0c9ff}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘮𝘦𝘢𝘯 𝘢 𝘭�
 
   <img src="https://file.garden/ade0uRrc7hT3IuzM/2854a0fb2f212883bbe733a2db09a87e.gif" width="850" height="150">
 
-𝐋𝐀𝐒𝐓 𝐋𝐎𝐆: *December. 17, 2026*
+𝐋𝐀𝐒𝐓 𝐋𝐎𝐆: *December. 20, 2026*
