@@ -60,11 +60,11 @@ $\color{#e0c9ff}{\text{ 𝘪 𝘫𝘶𝘴𝘵 𝘸𝘢𝘯𝘯𝘢 𝘴𝘢𝘺 
 $\color{#ccbfff}{\text{𝘮𝘢𝘬𝘪𝘯𝘨 𝘮𝘦 𝘢𝘭𝘸𝘢𝘺𝘴 𝘧𝘦𝘦𝘭 𝘣𝘦𝘵𝘵𝘦𝘳 𝘸𝘩𝘦𝘯 𝘪 𝘧𝘦𝘭𝘵 𝘥𝘰𝘸𝘯, 𝘮𝘢𝘬𝘪𝘯𝘨 𝘮𝘦 𝘭𝘢𝘶𝘨𝘩, 𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳 𝘸𝘪𝘵𝘩 𝘮𝘦,}}$ 
 $\color{#afa4f5}{\text{𝘫𝘶𝘴𝘵 𝘺𝘰𝘶 𝘤𝘩𝘦𝘤𝘬𝘪𝘯𝘨 𝘶𝘱 𝘰𝘯 𝘮𝘦 𝘸𝘢𝘴 𝘢𝘭𝘸𝘢𝘺𝘴 𝘦𝘯𝘰𝘶𝘨𝘩, 𝘴𝘰 𝘪 𝘸𝘢𝘯𝘵𝘦𝘥 𝘵𝘰 𝘵𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘵𝘩𝘢𝘵.ᐟ }}$
 
-  $\color{#f6f0ff}{\text{♡︎}}$ [𝗟𝗼𝟬𝗻𝘆𝗚𝗼𝗼𝗻](https://github.com/Lo0nyGoon), [𝗖𝗿𝘂𝗰𝗶𝗳𝗶𝗲𝗱𝗢𝗿𝗴𝗮𝗻](https://github.com/CrucifiedOrgan), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗶𝗻𝗴𝗲𝗿-𝗼𝗳-𝘁𝗵𝗲-𝗻𝗲𝘄𝗴𝗲𝗻𝗲𝘀𝗶𝘀](https://github.com/Singer-of-the-newgenesis)   $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐌𝐢𝐤𝐚𝐞𝐥𝐚}}$ ([𝗚𝟬𝗿𝗲𝗼𝗹𝗼𝗴𝘆](https://github.com/G0reology))
+  $\color{#f6f0ff}{\text{♡︎}}$ [𝗟𝗼𝟬𝗻𝘆𝗚𝗼𝗼𝗻](https://github.com/Lo0nyGoon), [𝗖𝗿𝘂𝗰𝗶𝗳𝗶𝗲𝗱𝗢𝗿𝗴𝗮𝗻](https://github.com/CrucifiedOrgan), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗶𝗻𝗴𝗲𝗿-𝗼𝗳-𝘁𝗵𝗲-𝗻𝗲𝘄𝗴𝗲𝗻𝗲𝘀𝗶𝘀](https://github.com/Singer-of-the-newgenesis)   $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐌𝐢𝐤𝐚𝐞𝐥𝐚}}$ ([𝗚𝟬𝗿𝗲𝗼𝗹𝗼𝗴𝘆](https://github.com/G0reology))
 
 $\color{#e0c9ff}{\text{ 𝘠𝘢𝘭𝘭 𝘢𝘳𝘦 𝘮𝘺 𝘤𝘭𝘰𝘴𝘦𝘴𝘵 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘰𝘬, 𝘱𝘵 𝘪𝘴 𝘯𝘦𝘷𝘦𝘳 𝘣𝘰𝘳𝘪𝘯𝘨 𝘸 𝘺𝘢𝘭𝘭 𝘰𝘯𝘭𝘪𝘯𝘦 𝘢𝘯𝘥 𝘪𝘭𝘺 𝘺𝘢𝘭𝘭/𝘱 𝘰𝘬𝘰𝘬 }}$ 
 
-  $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝘂𝗽𝗶𝗶𝗱𝘀𝗵𝗼𝘁](https://github.com/cupiidshot),   $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝗲𝗹𝗳-𝗽𝗿𝗲𝘀𝗲𝗿𝘃𝗮𝘁𝗶𝗼𝗻𝟴](https://github.com/self-preservation8)   $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐯𝐚𝐧𝐭𝐚}}$ ([𝗱𝗿-𝘃𝗮𝗻𝘁𝗮](https://github.com/dr-vanta))
+  $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝘂𝗽𝗶𝗶𝗱𝘀𝗵𝗼𝘁](https://github.com/cupiidshot),   $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝗲𝗹𝗳-𝗽𝗿𝗲𝘀𝗲𝗿𝘃𝗮𝘁𝗶𝗼𝗻𝟴](https://github.com/self-preservation8)   $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐯𝐚𝐧𝐭𝐚}}$ ([𝗱𝗿-𝘃𝗮𝗻𝘁𝗮](https://github.com/dr-vanta))
 
 $\color{#e0c9ff}{\text{ 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘤𝘩𝘶𝘥𝘴 𝘭𝘪𝘬𝘦 𝘢𝘯 𝘢𝘤𝘵𝘶𝘢𝘭 𝘧𝘢𝘵𝘩𝘦𝘳, 𝘐'𝘮 𝘢𝘭𝘸𝘢𝘺𝘴 𝘱𝘳𝘰𝘶𝘥 𝘰𝘧 𝘺𝘰𝘶 𝘣𝘰𝘵𝘩 𝘯𝘰 𝘮𝘢𝘵𝘵𝘦𝘳 𝘸𝘩𝘢𝘵 :-] }}$ 
 
@@ -92,7 +92,7 @@ $\color{#ccbfff}{\text{𝘺𝘰𝘶𝘳 𝘦𝘧𝘧𝘰𝘳𝘵𝘴 𝘵𝘰 �
 
 $\color{#afa4f5}{\text{ 𝘐 𝘓𝘖𝘝𝘌 𝘠𝘖𝘜 𝘚𝘖 𝘔𝘜𝘊𝘏 𝘑𝘈𝘕 𝘈𝘜𝘎𝘏𝘏 }}$ 
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝘆𝘂𝗸𝗶𝗼𝘇𝗸𝗶](https://github.com/yukiozki), [𝗕𝟭𝗺𝗷𝗶𝗻𝗶](https://github.com/B1mjini), [𝗱𝘆𝘀𝗼𝗰𝗼𝗿𝗲](https://github.com/dysocore), [𝗚𝗮𝗯𝗯𝗲𝗿𝘇𝗼𝗻𝗻𝗻𝗻](https://github.com/Gabberzonnnn), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗭𝘆𝗶𝗲𝗲𝗲](https://github.com/Zyieee)   $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐀𝐬𝐭𝐫𝐚}}$
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝘆𝘂𝗸𝗶𝗼𝘇𝗸𝗶](https://github.com/yukiozki), [𝗕𝟭𝗺𝗷𝗶𝗻𝗶](https://github.com/B1mjini), [𝗱𝘆𝘀𝗼𝗰𝗼𝗿𝗲](https://github.com/dysocore), [𝗚𝗮𝗯𝗯𝗲𝗿𝘇𝗼𝗻𝗻𝗻𝗻](https://github.com/Gabberzonnnn), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗭𝘆𝗶𝗲𝗲𝗲](https://github.com/Zyieee)   $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐀𝐬𝐭𝐫𝐚}}$
 
 $\color{#e0c9ff}{\text{ 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘢𝘳𝘦 𝘴𝘰 𝘤𝘰𝘰𝘭 𝘢𝘯𝘥 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘮𝘦𝘢𝘯 𝘴𝘰 𝘮𝘶𝘤𝘩 𝘵𝘰 𝘮𝘦 𝘦𝘷𝘦𝘯 𝘪𝘧 𝘸𝘦 𝘥𝘰𝘯𝘵 𝘵𝘢𝘭𝘬 𝘢𝘴 𝘮𝘶𝘤𝘩 𝘢𝘴 𝘣𝘦𝘧𝘰𝘳𝘦.ᐟ.ᐟ}}$
 $\color{#ccbfff}{\text{𝘪𝘮 𝘴𝘰 𝘨𝘭𝘢𝘥 𝘵𝘩𝘢𝘵 𝘪𝘮 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘢𝘭𝘭 𝘵𝘩𝘦 𝘭𝘰𝘯𝘦𝘭𝘺 𝘥𝘢𝘺𝘴 𝘵𝘩𝘢𝘵 𝘪𝘷𝘦 𝘦𝘹𝘱𝘦𝘳𝘪𝘦𝘯𝘤𝘦𝘥 𝘩𝘢𝘷𝘦 𝘣𝘦𝘦𝘯 𝘭𝘦𝘴𝘴 𝘴𝘪𝘯𝘤𝘦 𝘪 𝘮𝘦𝘵 𝘺𝘰𝘶 𝘢𝘭𝘭.ᐟ.ᐟ 𝘪𝘭𝘺 𝘶 𝘨𝘶𝘺𝘴}}$
@@ -101,7 +101,7 @@ $\color{#afa4f5}{\text{𝘪 𝘮𝘢𝘺 𝘣𝘦 𝘮𝘦𝘢𝘯 𝘴𝘰𝘮�
 
 </p>
 
-  $\color{#f6f0ff}{\text{♡︎}}$  [𝗣𝗶𝘅𝗲𝗹𝗕𝗿𝗶𝗰𝗸𝘇](https://github.com/PixelBrickz), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗼𝗰𝗶𝗮𝗹-𝟯](https://github.com/Social-3)   $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐀𝐬𝐭𝐫𝐚 𝐏𝐡𝐚𝐧𝐭𝐨𝐦 ♡ 𝐓𝐨𝐛𝐢𝐚𝐬!}}$
+  $\color{#f6f0ff}{\text{♡︎}}$  [𝗣𝗶𝘅𝗲𝗹𝗕𝗿𝗶𝗰𝗸𝘇](https://github.com/PixelBrickz), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗼𝗰𝗶𝗮𝗹-𝟯](https://github.com/Social-3)   $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐀𝐬𝐭𝐫𝐚 𝐏𝐡𝐚𝐧𝐭𝐨𝐦 ♡ 𝐓𝐨𝐛𝐢𝐚𝐬!}}$
 
 $\color{#e0c9ff}{\text{ 𝘺𝘰𝘶 𝘵𝘸𝘰 𝘢𝘳𝘦 𝘵𝘩𝘦 𝘮𝘰𝘴𝘵 𝘯𝘪𝘤𝘦𝘴𝘵 𝘱𝘦𝘰𝘱𝘭𝘦 𝘦𝘷𝘦𝘳, 𝘴𝘵𝘢𝘺𝘪𝘯𝘨 𝘣𝘺 𝘮𝘺 𝘴𝘪𝘥𝘦 𝘭𝘰𝘯𝘨𝘦𝘳 𝘵𝘩𝘢𝘯 𝘰𝘵𝘩𝘦𝘳𝘴 𝘤𝘰𝘶𝘭𝘥 }}$
 $\color{#ccbfff}{\text{ 𝘐 𝘓𝘖𝘝𝘌 𝘠𝘖𝘜 𝘎𝘜𝘠𝘚. }}$
@@ -125,7 +125,7 @@ $\color{#524AC0}{\text{ 𝘪𝘯 𝘤𝘰𝘯𝘤𝘭𝘶𝘴𝘪𝘰𝘯, 𝘪 
 
 $\color{#e0c9ff}{\text{𝘏𝘐 𝘚𝘛𝘐𝘕𝘒𝘠𝘠, 𝘐 𝘞𝘈𝘕𝘛 𝘛𝘖 𝘚𝘈𝘠 𝘐 𝘏𝘖𝘗𝘌 𝘜 𝘏𝘈𝘝𝘌 𝘈 𝘕𝘐𝘊𝘌 𝘋𝘈𝘠𝘠𝘠 𝘈𝘕𝘋 𝘠𝘖𝘜 𝘉𝘌𝘛𝘛𝘌𝘙 𝘛𝘈𝘒𝘌 𝘊𝘈𝘙𝘌 𝘖𝘍 𝘜𝘙𝘚𝘌𝘓𝘍.ᐟ.ᐟ}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝗿𝗲𝗮𝗺𝗽𝘂𝗳𝗳𝗹𝗶𝗻𝗴𝘀](https://github.com/creampufflings), [𝗮𝗲𝘁𝗵𝗲𝗿𝗽𝗮𝗿𝗮𝗱𝗶𝘀𝗲](https://github.com/aetherparadise), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗶𝘁𝗼𝗯𝗲𝗮𝗿](https://github.com/itobear) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐑𝐚𝐢𝐧.𝐞!}}$
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝗿𝗲𝗮𝗺𝗽𝘂𝗳𝗳𝗹𝗶𝗻𝗴𝘀](https://github.com/creampufflings), [𝗮𝗲𝘁𝗵𝗲𝗿𝗽𝗮𝗿𝗮𝗱𝗶𝘀𝗲](https://github.com/aetherparadise), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗶𝘁𝗼𝗯𝗲𝗮𝗿](https://github.com/itobear) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐑𝐚𝐢𝐧.𝐞!}}$
 
 $\color{#e0c9ff}{\text{𝘺𝘶 𝘨𝘶𝘺.𝘴 𝘳 𝘥𝘢 𝘣𝘦.𝘴𝘵 𝘱𝘦𝘰 𝘱𝘭𝘦 𝘦𝘷𝘦𝘳 𝘪 𝘤𝘢𝘯 .𝘵 𝘣𝘦𝘭𝘪𝘦𝘷 𝘦 𝘺𝘶 𝘨𝘶𝘺.𝘴 𝘳 𝘮𝘺 𝘣𝘦𝘴𝘵 𝘧𝘳𝘦𝘪𝘯𝘥𝘴 ,,}}$
 $\color{#ccbfff}{\text{𝘪𝘭 𝘶𝘷. 𝘶𝘨𝘶𝘺𝘴 𝘴𝘰 𝘮𝘶𝘤𝘩 𝘪𝘵 𝘯𝘮𝘢𝘬 𝘦.𝘴 𝘮𝘦 𝘤𝘳𝘺 𝘪𝘮 𝘴𝘰 𝘨𝘭𝘢. 𝘥 𝘪 𝘮𝘦𝘵 𝘥𝘢 𝘵𝘩𝘳𝘦𝘦 𝘰𝘧 𝘺𝘰𝘶;𝘸𝘪𝘵𝘩𝘰𝘶 .𝘵 𝘺𝘶 𝘨𝘶𝘺𝘴 𝘪 𝘸𝘰𝘶𝘥𝘭𝘯.𝘵 𝘩𝘢𝘷𝘦 𝘮𝘢𝘯𝘺 𝘱𝘦𝘰𝘱 𝘭𝘦 2 𝘵𝘢𝘭𝘬 2 . .}}$
@@ -150,11 +150,11 @@ $\color{#e0c9ff}{\text{𝘠𝘰𝘶𝘳𝘦 𝘭𝘪𝘵𝘦𝘳𝘢𝘭𝘭𝘺
 
 $\color{#ccbfff}{\text{𝘛𝘩𝘪𝘴 𝘢𝘱𝘱𝘳𝘦𝘤𝘪𝘢𝘵𝘪𝘰𝘯 𝘮𝘦𝘴𝘴𝘢𝘨𝘦 𝘸𝘢𝘴 𝘧𝘳𝘰𝘮 𝘛0𝘙4𝘟 ⁠◠𝘰⁠◠}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗜𝗹𝗼𝘃𝗲-𝗵𝗶𝗺](https://github.com/ilove-him)  , [𝗰-𝘂𝘁𝗲𝘀𝘆](https://github.com/c-utesy) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗢𝗹𝗴𝗮𝗦𝗶𝗻𝘅𝗲𝗿](https://github.com/olgasinxer) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗩𝗔𝗿𝘁𝗳𝘂𝗹𝘁𝗿𝘂𝘀𝘁](https://github.com/VArtfultrust)
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗜𝗹𝗼𝘃𝗲-𝗵𝗶𝗺](https://github.com/ilove-him)  , [𝗰-𝘂𝘁𝗲𝘀𝘆](https://github.com/c-utesy) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗢𝗹𝗴𝗮𝗦𝗶𝗻𝘅𝗲𝗿](https://github.com/olgasinxer) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗩𝗔𝗿𝘁𝗳𝘂𝗹𝘁𝗿𝘂𝘀𝘁](https://github.com/VArtfultrust)
 
 $\color{#e0c9ff}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘢𝘸𝘦𝘴𝘰𝘮𝘦 𝘴𝘢𝘶𝘤𝘦 𝘪𝘭𝘰𝘷𝘦 𝘭𝘰𝘷𝘦𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘭𝘭𝘭𝘭𝘭𝘭𝘭 𝘢𝘸𝘸𝘸𝘸𝘸𝘸.𝘸.𝘸.𝘸.𝘸𝘸𝘸𝘸}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝗽𝗻-𝗰𝗼𝗼𝗸](https://github.com/cpn-cook) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝘁𝗲𝗮𝗺𝗽𝘂𝗻𝗸𝗶𝘁𝘁𝘆](https://github.com/steampunkitty) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐯𝐚𝐥𝐨𝐫𝐢𝐞}}$
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗰𝗽𝗻-𝗰𝗼𝗼𝗸](https://github.com/cpn-cook) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝘁𝗲𝗮𝗺𝗽𝘂𝗻𝗸𝗶𝘁𝘁𝘆](https://github.com/steampunkitty) $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐯𝐚𝐥𝐨𝐫𝐢𝐞}}$
 
 $\color{#e0c9ff}{\text{𝘩𝘪 𝘨𝘶𝘺𝘴 𝘪 𝘏𝘈𝘛𝘌 𝘠𝘖𝘜 𝘨𝘶𝘺𝘴 𝘴𝘰 𝘮𝘶𝘤𝘩.... 𝘨𝘦𝘵 𝘯𝘰𝘳𝘮𝘢𝘭 𝘚𝘔𝘏𝘏𝘏𝘏 𝘷𝘦𝘳𝘪𝘵𝘺 𝘸𝘪𝘭𝘭 𝘨𝘦𝘵 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴... 𝘬𝘪𝘥𝘥𝘪𝘯𝘨 𝘪𝘭𝘺 𝘨𝘶𝘺𝘴 𝘢𝘯𝘥 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘮𝘢𝘬𝘦 𝘮𝘺}}$ $\color{#ccbfff}{\text{𝘥𝘢𝘺 𝘥𝘦𝘴𝘱𝘪𝘵𝘦 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘣𝘭𝘰𝘸𝘪𝘯𝘨 𝘶𝘱 𝘮𝘺 𝘭𝘢𝘱𝘵𝘰𝘱.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ - 𝘷𝘢𝘭}}$
 
@@ -170,7 +170,7 @@ $\color{#ccbfff}{\text{𝘮𝘺 𝘨𝘪𝘵𝘩𝘶𝘣 𝘪𝘴 @𝘥𝘳𝘢�
 
 $\color{#e0c9ff}{\text{𝘩𝘪 𝘮𝘦𝘸.ᐟ.ᐟ.ᐟ 𝘺𝘰𝘶'𝘳𝘦 𝘴𝘰 𝘤𝘰𝘰𝘭 𝘢𝘯𝘥 𝘢𝘸𝘦𝘴𝘰𝘮𝘦 𝘢𝘯𝘯𝘥 𝘪 𝘭𝘰𝘷𝘦 𝘶𝘳 𝘱𝘰𝘯𝘪𝘦𝘴.ᐟ.ᐟ 𝘰𝘬 𝘣𝘺𝘦}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗙𝗹𝘂𝗳𝗳𝗽𝘂𝗳𝗳𝘇](https://github.com/fluffpuffz), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗫𝗔𝗡𝗗𝗥𝗘𝗢𝗛𝗭𝗔𝗡𝗭𝗔𝗡](https://github.com/xandreohzanzan) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗢𝗛𝗕𝗨𝗡𝗡𝗬𝗕𝗨𝗡𝗡𝗬](https://github.com/OHBUNNYBUNNY)
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗙𝗹𝘂𝗳𝗳𝗽𝘂𝗳𝗳𝘇](https://github.com/fluffpuffz), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗫𝗔𝗡𝗗𝗥𝗘𝗢𝗛𝗭𝗔𝗡𝗭𝗔𝗡](https://github.com/xandreohzanzan) $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗢𝗛𝗕𝗨𝗡𝗡𝗬𝗕𝗨𝗡𝗡𝗬](https://github.com/OHBUNNYBUNNY)
 
 $\color{#e0c9ff}{\text{𝘺𝘰𝘶 𝘵𝘸𝘰 𝘮𝘢𝘬𝘦 𝘮𝘺 𝘥𝘢𝘺 𝘣𝘳𝘪𝘨𝘩𝘵𝘦𝘳 𝘵𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘴𝘰 𝘮𝘶𝘤𝘩 𝘧𝘰𝘳 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘦𝘪𝘯𝘨 𝘩𝘦𝘳𝘦 𝘧𝘰𝘳 𝘮𝘦}}$
 
@@ -200,7 +200,7 @@ $\color{#e0c9ff}{\text{𝘑𝘶𝘴𝘵 𝘸𝘢𝘯𝘵𝘦𝘥 𝘵𝘰 𝘮�
 $\color{#ccbfff}{\text{𝘢𝘯𝘥 𝘐 𝘥𝘰𝘯’𝘵 𝘵𝘩𝘪𝘯𝘬 𝘵𝘩𝘢𝘵 𝘸𝘪𝘭𝘭 𝘦𝘷𝘦𝘳 𝘤𝘩𝘢𝘯𝘨𝘦, 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘈𝘴𝘵𝘳𝘢𝘭, 𝘥𝘰𝘯’𝘵 𝘴𝘵𝘰𝘱 𝘣𝘦𝘪𝘯𝘨 𝘺𝘰𝘶.}}$
 $\color{#afa4f5}{\text{𝘛𝘩𝘦 𝘸𝘰𝘳𝘭𝘥 𝘪𝘴 𝘮𝘰𝘳𝘦 𝘣𝘦𝘢𝘶𝘵𝘪𝘧𝘶𝘭 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘪𝘯 𝘪𝘵 𝘢𝘯𝘥 𝘯𝘰𝘵 𝘦𝘷𝘦𝘯 𝘵𝘩𝘦 𝘴𝘵𝘢𝘳𝘴 𝘤𝘢𝘯 𝘤𝘰𝘮𝘱𝘢𝘳𝘦 𝘵𝘰 𝘺𝘰𝘶𝘳 𝘣𝘦𝘢𝘶𝘵𝘺.}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗺𝗶𝗰𝗵𝗮𝗯𝘂𝗿𝗴𝗲𝗿𝗸𝗶𝗻𝗴](http://github.com/michaburgerking), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗸𝗲𝗲𝗽𝗺𝗲𝗼𝗻𝗳𝗶𝗿𝗲](http://github.com/keepmeonfire) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗮𝘀𝗵-𝗱𝗶𝗲𝘀-𝗮𝗹𝗼𝗻𝗲](http://github.com/ash-dies-alone)
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗺𝗶𝗰𝗵𝗮𝗯𝘂𝗿𝗴𝗲𝗿𝗸𝗶𝗻𝗴](http://github.com/michaburgerking), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗸𝗲𝗲𝗽𝗺𝗲𝗼𝗻𝗳𝗶𝗿𝗲](http://github.com/keepmeonfire) $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗮𝘀𝗵-𝗱𝗶𝗲𝘀-𝗮𝗹𝗼𝗻𝗲](http://github.com/ash-dies-alone)
 
 $\color{#e0c9ff}{\text{𝘩𝘪.ᐟ 𝘪𝘮 𝘯𝘰𝘵 𝘴𝘶𝘳𝘦 𝘪𝘧 𝘺𝘰𝘶'𝘭𝘭 𝘴𝘦𝘦 𝘵𝘩𝘪𝘴 𝘣𝘶𝘵 𝘴𝘵𝘪𝘭𝘭. 𝘮𝘪𝘤𝘩𝘢, 𝘵𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨 𝘸𝘪𝘵𝘩 𝘮𝘦 𝘵𝘩𝘳𝘰𝘶𝘨𝘩 𝘢𝘭𝘭 𝘵𝘩𝘦𝘴𝘦 𝘺𝘦𝘢𝘳𝘴.}}$
 $\color{#ccbfff}{\text{𝘪 𝘸𝘪𝘴𝘩 𝘪 𝘤𝘰𝘶𝘭𝘥'𝘷𝘦 𝘣𝘦𝘦𝘯 𝘢𝘣𝘭𝘦 𝘵𝘰 𝘴𝘢𝘺 𝘵𝘩𝘢𝘵 𝘵𝘰 𝘬𝘪𝘸𝘪... ;}}$
@@ -230,7 +230,7 @@ $\color{#ccbfff}{\text{𝘵𝘢𝘭𝘬 𝘵𝘰 𝘶𝘴, 𝘢𝘯𝘥 𝘫𝘶
 
 $\color{#afa4f5}{\text{𝘸𝘦 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢 𝘭𝘰𝘵/𝘱 𝘢𝘯𝘥 𝘸𝘦 𝘢𝘭𝘭, 𝘦𝘷𝘦𝘯 𝘵𝘰𝘯𝘺, 𝘦𝘯𝘫𝘰𝘺 𝘪𝘯𝘵𝘦𝘳𝘢𝘤𝘵𝘪𝘰𝘯𝘴 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶.}}$
 
-   $\color{#f6f0ff}{\text{♡︎}}$ [𝗥𝟯𝗴𝗲𝗰𝘁](http://github.com/R3gect), [𝗰𝘂𝗽𝟭𝗱𝗰𝘂𝗽𝘀](http://github.com/cup1dcups), [𝗴𝘂𝘁𝘁𝗽𝘂𝗸𝗿𝗿](http://github.com/guttpukrr), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝗹𝗲𝗲𝗽𝘆𝗮𝗿𝗰𝗮𝗱𝗲](http://github.com/sleepyarcade) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗧𝗵𝗲𝗮𝘀𝘁𝗿𝗮𝗹𝗰𝗿𝗮𝗯](http://github.com/Theastralcrab)
+   $\color{#f6f0ff}{\text{♡︎}}$ [𝗥𝟯𝗴𝗲𝗰𝘁](http://github.com/R3gect), [𝗰𝘂𝗽𝟭𝗱𝗰𝘂𝗽𝘀](http://github.com/cup1dcups), [𝗴𝘂𝘁𝘁𝗽𝘂𝗸𝗿𝗿](http://github.com/guttpukrr), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝗹𝗲𝗲𝗽𝘆𝗮𝗿𝗰𝗮𝗱𝗲](http://github.com/sleepyarcade) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗧𝗵𝗲𝗮𝘀𝘁𝗿𝗮𝗹𝗰𝗿𝗮𝗯](http://github.com/Theastralcrab)
 
 $\color{#e0c9ff}{\text{𝘙𝘦𝘨𝘦𝘤𝘵, 𝘺𝘰𝘶'𝘳𝘦 𝘸𝘰𝘯𝘥𝘦𝘳𝘧𝘶𝘭 𝘢𝘯𝘥 𝘥𝘰 𝘴𝘰 𝘮𝘶𝘤𝘩 𝘢𝘣𝘥 𝘦𝘷𝘦𝘯 𝘮𝘰𝘳𝘦 𝘵𝘩𝘢𝘯 𝘦𝘯𝘰𝘶𝘨𝘩 𝘵𝘰 𝘮𝘢𝘬𝘦 𝘮𝘪𝘯𝘦 𝘢𝘯𝘥 𝘡𝘦'𝘴 𝘥𝘢𝘺 𝘸𝘰𝘯𝘥𝘦𝘳𝘧𝘶𝘭.}}$
 
@@ -292,7 +292,7 @@ $\color{#ccbfff}{\text{𝘺𝘰𝘶𝘳𝘦 𝘴𝘵𝘪𝘭𝘭 𝘳𝘦𝘢�
 $\color{#afa4f5}{\text{𝘢𝘯𝘺𝘸𝘢𝘺 𝘪 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘣𝘳𝘰 𝘦𝘷𝘦𝘯 𝘪𝘧 𝘺𝘰𝘶 𝘥𝘰𝘯𝘵 𝘴𝘦𝘦 𝘵𝘴 𝘫𝘶𝘴𝘵 𝘬𝘯𝘰𝘸 𝘺𝘰𝘶𝘳𝘦 𝘢 𝘷𝘦𝘳𝘺 𝘥𝘦𝘢𝘳 𝘧𝘳𝘪𝘦𝘯𝘥 𝘰𝘧 𝘮𝘪𝘯𝘦}}$
 $\color{#8b7ee0}{\text{𝘮𝘦 𝘢𝘯𝘥 𝘪 𝘭𝘰𝘰𝘬 𝘧𝘰𝘳𝘸𝘢𝘳𝘥 𝘵𝘰 𝘵𝘢𝘭𝘬𝘪𝘯𝘨 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘢𝘯𝘥 𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘨𝘢𝘮𝘦𝘴 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳𝘺𝘵𝘪𝘮𝘦 𝘸𝘦 𝘥𝘰 𝘪 𝘎𝘜𝘌𝘚𝘚.}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗢𝗹𝗴𝗮𝗦𝗶𝗻𝘅𝗲𝗿](http://github.com/OlgaSinxer) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗲𝗮𝘀𝗮𝗹𝘁](http://github.com/flowerseasalt)
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗢𝗹𝗴𝗮𝗦𝗶𝗻𝘅𝗲𝗿](http://github.com/OlgaSinxer) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗲𝗮𝘀𝗮𝗹𝘁](http://github.com/flowerseasalt)
 
 $\color{#e0c9ff}{\text{𝘋𝘖𝘡𝘠 𝘠𝘖𝘜 𝘈𝘙𝘌 𝘈𝘓𝘞𝘈𝘠𝘚 𝘚𝘖 𝘏𝘈𝘗𝘗𝘠 𝘈𝘕𝘋 𝘛𝘏𝘈𝘛 𝘔𝘈𝘒𝘌𝘚 𝘔𝘌 𝘏𝘈𝘗𝘗𝘠 𝘕𝘖 𝘔𝘈𝘛𝘛𝘌𝘙 𝘞𝘏𝘈𝘛 𝘈𝘓𝘙𝘌𝘈𝘋𝘠 𝘏𝘈𝘗𝘗𝘌𝘕𝘌𝘋 𝘐𝘕 𝘔𝘠 𝘋𝘈𝘠}}$
 $\color{#ccbfff}{\text{(𝘵𝘰𝘮𝘢𝘵𝘰𝘦𝘴 𝘣𝘢𝘤𝘬) 𝘈𝘕𝘋 𝘔𝘈𝘔𝘈 𝘖𝘗𝘖𝘗 𝘠𝘖𝘜 𝘈𝘙𝘌 𝘚𝘖 𝘎𝘖𝘈𝘛𝘌𝘋 𝘍𝘖𝘙 𝘎𝘐𝘝𝘐𝘕𝘎 𝘔𝘌 𝘛𝘏𝘈𝘛 𝘌𝘟𝘛𝘙𝘈 𝘗𝘜𝘚𝘏 𝘛𝘖 𝘎𝘌𝘛 𝘔𝘌 𝘖𝘜𝘛 𝘖𝘍 𝘈 𝘉𝘈𝘋}}$
@@ -300,7 +300,7 @@ $\color{#afa4f5}{\text{𝘙𝘌𝘓𝘈𝘛𝘐𝘖𝘕𝘚𝘏𝘐𝘗}}$
 
 $\color{#8b7ee0}{\text{𝘚𝘦𝘤𝘰𝘯𝘥 𝘪𝘯 𝘤𝘰𝘮𝘮𝘢𝘯𝘥 𝘪𝘯 𝘎𝘢𝘳𝘳𝘶𝘴 𝘵𝘰𝘰𝘵𝘴 𝘰𝘧𝘧}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗲𝗮𝘀𝗮𝗹𝘁](http://github.com/flowerseasalt), [𝗹𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/lynxcified), $\color{#f6f0ff}{\text{𝐚𝐧𝐝 𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀'𝘀 𝗴𝗳 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws)
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗲𝗮𝘀𝗮𝗹𝘁](http://github.com/flowerseasalt), [𝗹𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/lynxcified), $\color{#f6f0ff}{\text{𝐚𝐧𝐝 𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀'𝘀 𝗴𝗳 𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws)
 
 
 $\color{#e0c9ff}{\text{𝘐 𝘸𝘢𝘯𝘯𝘢 𝘵𝘩𝘢𝘯𝘬 𝘵𝘩𝘦𝘮 𝘧𝘳𝘰𝘮 𝘵𝘩𝘦 𝘣𝘰𝘵𝘵𝘰𝘮 𝘰𝘧 𝘮𝘺 𝘩𝘦𝘢𝘳𝘵 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨 𝘪𝘯 𝘮𝘺 𝘭𝘪𝘧𝘦 𝘢𝘯𝘥 𝘪𝘮 𝘴𝘰 𝘩𝘢𝘱𝘱𝘺 𝘧𝘰𝘳 𝘮𝘦𝘦𝘵𝘪𝘯𝘨 𝘵𝘩𝘦𝘮 𝘢𝘯𝘥 𝘪 𝘸𝘪𝘴𝘩 𝘵𝘩𝘦𝘪𝘳 𝘭𝘪𝘧𝘦 𝘨𝘰𝘦𝘴}}$
@@ -308,7 +308,7 @@ $\color{#ccbfff}{\text{(𝘢𝘴 𝘵𝘩𝘦𝘺 𝘵𝘳𝘶𝘭𝘺 𝘸𝘪�
 
 $\color{#afa4f5}{\text{𝘗𝘭𝘦𝘢𝘴𝘦 𝘴𝘵𝘢𝘺 𝘪𝘯 𝘮𝘺 𝘭𝘪𝘧𝘦 𝘶𝘯𝘵𝘪𝘭 𝘪 𝘵𝘳𝘶𝘭𝘺 𝘨𝘰 𝘵𝘰 𝘵𝘩𝘦 𝘢𝘭𝘭𝘴𝘱𝘢𝘳𝘬}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗜𝗺𝗹𝗶𝘁𝗲𝗿𝗮𝗹𝗹𝘆𝗕𝗲𝗹𝗹](http://github.com/ImliterallyBell), [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws), [𝗗𝗮𝗮𝗲𝗖𝗵𝗿𝗶𝘀𝘁𝗶𝗻𝗲](http://github.com/DaaeChristine), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗗𝗼𝘃𝗲𝘀𝗼𝗳𝗢𝗽𝘁𝗶𝗺𝘂𝘀](http://github.com/DovesofOptimus) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐂𝐢𝐚𝐫𝐚𝐧}}$ ([𝗹𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/lynxcified))
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗜𝗺𝗹𝗶𝘁𝗲𝗿𝗮𝗹𝗹𝘆𝗕𝗲𝗹𝗹](http://github.com/ImliterallyBell), [𝗼𝗽𝘁𝗶𝗽𝗮𝘄𝘀](http://github.com/optipaws), [𝗗𝗮𝗮𝗲𝗖𝗵𝗿𝗶𝘀𝘁𝗶𝗻𝗲](http://github.com/DaaeChristine), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗗𝗼𝘃𝗲𝘀𝗼𝗳𝗢𝗽𝘁𝗶𝗺𝘂𝘀](http://github.com/DovesofOptimus) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐂𝐢𝐚𝐫𝐚𝐧}}$ ([𝗹𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/lynxcified))
 
 $\color{#e0c9ff}{\text{𝘏𝘈𝘐𝘈𝘐𝘈𝘐𝘈 𝘠𝘖𝘜 𝘍𝘜𝘕𝘒𝘚.ᐟ.ᐟ.ᐟ 𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘱𝘶𝘵𝘵𝘪𝘯𝘨 𝘶𝘱 𝘸𝘪𝘵𝘩 𝘮𝘦 𝘢𝘯𝘥 𝘱𝘭𝘢𝘺𝘪𝘯𝘨 𝘢𝘭𝘰𝘯𝘨, 𝘐 𝘸𝘢𝘴 𝘨𝘰𝘯𝘯𝘢 𝘨𝘪𝘷𝘦 𝘶𝘱 𝘰𝘯 𝘱𝘵 𝘢𝘧𝘵𝘦𝘳 𝘮𝘺 2 𝘦𝘹.ᐣ}}$
 $\color{#ccbfff}{\text{𝘍𝘳𝘪𝘦𝘯𝘥𝘴 𝘦𝘯𝘥𝘦𝘥 𝘶𝘱 𝘳𝘦𝘱𝘭𝘢𝘤𝘪𝘯𝘨 𝘮𝘦 𝘣𝘶𝘵 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘨𝘦𝘯𝘶𝘪𝘯𝘦𝘭𝘺 𝘮𝘢𝘥𝘦 𝘮𝘦 𝘴𝘵𝘢𝘺 𝘧𝘪𝘭𝘭𝘪𝘯𝘨 𝘶𝘱 𝘵𝘩𝘦 𝘴𝘱𝘢𝘤𝘦 𝘸𝘪𝘵𝘩 𝘫𝘰𝘺 𝘢𝘯𝘥 𝘧𝘶𝘯𝘬, 𝘐𝘓𝘎𝘚𝘔.ᐟ.ᐟ 𝘗𝘩𝘢𝘳𝘮𝘢 𝘰𝘶𝘵}}$
@@ -319,14 +319,14 @@ $\color{#f6f0ff}{\text{♡︎}}$ [𝗴𝗲𝗿𝗺𝗮𝗻𝘀𝘁𝗮𝗿𝗲](
 
 $\color{#e0c9ff}{\text{𝘏𝘐𝘐 𝘟𝘈𝘓 𝘐 𝘓𝘖𝘝𝘌 𝘜 𝘐 𝘓𝘖𝘝𝘌 𝘠𝘖𝘜 𝘚𝘖 𝘔𝘠𝘊𝘏 𝘜 𝘔𝘌𝘈𝘕 𝘛𝘏𝘌 𝘞𝘖𝘙𝘓𝘋 𝘛𝘖 𝘔𝘌 𝘜𝘙 𝘔𝘛 𝘌𝘝𝘌𝘙𝘠𝘛𝘏𝘐𝘕𝘎 𝘐 𝘓𝘖𝘝𝘌 𝘜 𝘜𝘙 𝘈𝘞𝘙𝘚𝘖𝘔𝘌 𝘜𝘙 𝘈𝘞𝘌𝘚𝘖𝘔𝘌 𝘐 𝘓𝘝𝘖𝘌 𝘜 𝘐 𝘓𝘖𝘝𝘌 𝘜😢😢𝘐 𝘓𝘖𝘖𝘖𝘝𝘌𝘌 𝘠𝘖𝘠𝘜𝘛𝘜𝘜𝘠𝘖𝘠𝘖𝘠𝘖𝘠𝘐𝘛𝘠𝘜}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗙𝗶𝘀𝗵𝘁𝗻𝗲𝘁](http://github.com/Fishtnet), [𝘂𝗸𝗲𝘀𝗽𝗮𝗺𝘁𝗼𝗻](http://github.com/ukespamton), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗱𝗼𝗴𝘁𝗶𝗲𝗿](http://github.com/dogtier) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐚𝐧𝐭𝐲}}$
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗙𝗶𝘀𝗵𝘁𝗻𝗲𝘁](http://github.com/Fishtnet), [𝘂𝗸𝗲𝘀𝗽𝗮𝗺𝘁𝗼𝗻](http://github.com/ukespamton), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗱𝗼𝗴𝘁𝗶𝗲𝗿](http://github.com/dogtier) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐚𝐧𝐭𝐲}}$
 
 $\color{#e0c9ff}{\text{𝘢𝘸𝘦𝘩𝘩 𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘢𝘮𝘢𝘻𝘪𝘯𝘨.ᐟ.ᐟ.ᐟ 𝘵𝘣𝘩 𝘪 𝘩𝘢𝘷𝘦𝘯𝘵 𝘵𝘢𝘭𝘬𝘦𝘥 𝘵𝘰 𝘴𝘶𝘮 𝘰𝘧 𝘶 𝘪𝘯 𝘢𝘸𝘩𝘪𝘭𝘦 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘰𝘧 𝘱𝘦𝘳𝘴𝘰𝘯𝘢𝘭 𝘵𝘩𝘪𝘯𝘨𝘴, 𝘣𝘶𝘵 𝘐 𝘢𝘱𝘱𝘳𝘦𝘤𝘪𝘢𝘵𝘦 𝘶𝘳 𝘨𝘶𝘺𝘴' 𝘤𝘰𝘮𝘱𝘢𝘯𝘺 𝘴𝘮.ᐟ.ᐟ.ᐟ 𝘸𝘦 𝘢𝘭𝘭 𝘨𝘰𝘯𝘯𝘢 𝘤𝘶𝘥𝘥𝘭𝘦 𝘢𝘯𝘥 𝘩𝘶𝘨 𝘰𝘬𝘦𝘺𝘺....ᐣ.ᐣ.ᐣ}}$
 $\color{#ccbfff}{\text{ᵔ—ᵔ 𝘜 𝘎𝘐𝘝 𝘔𝘌 𝘔𝘖𝘌 𝘈𝘎𝘙𝘌𝘚𝘚𝘐𝘖𝘕 𝘋𝘈𝘞𝘞𝘌𝘏𝘏𝘏}}$
 
 $\color{#afa4f5}{\text{𝘵𝘩𝘺 𝘢𝘳𝘦 𝘷𝘦𝘳𝘺 𝘤𝘶𝘵𝘦 𝘢𝘯𝘥 𝘯𝘪𝘤𝘦...𝘧𝘰𝘭𝘭𝘰𝘸 𝘥𝘦𝘮.ᐟ}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗖𝗮𝗽𝘁𝗮𝗶𝗻𝗦𝗮𝗻𝗱𝗶𝘄𝗶𝗰𝗵](http://github.com/CaptainSandawich), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗟𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/Lynxcified) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐁𝐞𝐥𝐥}}$
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗖𝗮𝗽𝘁𝗮𝗶𝗻𝗦𝗮𝗻𝗱𝗶𝘄𝗶𝗰𝗵](http://github.com/CaptainSandawich), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗟𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](http://github.com/Lynxcified) $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐁𝐞𝐥𝐥}}$
 
 $\color{#e0c9ff}{\text{𝘏𝘐𝘐 𝘤𝘩𝘶𝘥𝘪𝘵𝘺𝘴. 𝘑𝘶𝘴𝘵 𝘸𝘢𝘯𝘯𝘢 𝘴𝘢𝘺 𝘩𝘰𝘸 𝘮𝘶𝘤𝘩 𝘐 𝘢𝘱𝘱𝘳𝘦𝘤𝘪𝘢𝘵𝘦 𝘺𝘰𝘶 𝟤, 𝘸𝘩𝘦𝘯𝘦𝘷𝘦𝘳 𝘐 𝘧𝘦𝘦𝘭 𝘥𝘰𝘸𝘯, 𝘊𝘢𝘱𝘵 𝘢𝘯𝘥 𝘊𝘪𝘢𝘳𝘢𝘯 𝘐 𝘤𝘢𝘯 𝘢𝘭𝘸𝘢𝘺𝘴 𝘵𝘢𝘭𝘬 𝘵𝘰 𝘢𝘯𝘥 𝘧𝘦𝘦𝘭 𝘣𝘦𝘵𝘵𝘦𝘳.}}$
 $\color{#ccbfff}{\text{𝘠𝘰𝘶 𝘵𝘸𝘰 𝘮𝘢𝘬𝘦 𝘮𝘦 𝘭𝘢𝘶𝘨𝘩 𝘢𝘯𝘥 𝘨𝘪𝘷𝘦 𝘮𝘦 𝘪𝘯𝘴𝘱𝘪𝘳𝘢𝘵𝘪𝘰𝘯. 𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘵𝘢𝘭𝘦𝘯𝘵𝘦𝘥, 𝘴𝘵𝘳𝘰𝘯𝘨 𝘢𝘯𝘥 𝘧𝘶𝘯𝘯𝘺. 𝘛𝘺𝘴𝘮 𝘧𝘰𝘳 𝘴𝘵𝘪𝘤𝘬𝘪𝘯𝘨 𝘸𝘪𝘵𝘩 𝘮𝘴.ᐟ.ᐟ}}$
@@ -347,7 +347,7 @@ $\color{#afa4f5}{\text{𝘸𝘪𝘵𝘩 𝘮𝘦 𝘶𝘯𝘵𝘪𝘭 𝘯𝘰�
 $\color{#8b7ee0}{\text{𝘋𝘰𝘯'𝘵 𝘦𝘯𝘷𝘺 𝘰𝘵𝘩𝘦𝘳𝘴.. 𝘠𝘰𝘶 𝘸𝘪𝘭𝘭 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘦 𝘢𝘸𝘦𝘴𝘰𝘮𝘦 𝘪𝘯 𝘮𝘺 𝘦𝘺𝘦𝘴, 𝘭𝘢𝘥. 𝘐'𝘮 𝘵𝘳𝘶𝘭𝘺 𝘨𝘳𝘢𝘵𝘦𝘧𝘶𝘭 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘺𝘰𝘶.}}$
 $\color{#796cd9}{\text{𝘔𝘺 𝘵𝘳𝘶𝘦 𝘢𝘯𝘥 𝘣𝘦𝘴𝘵 𝘮𝘢𝘵𝘦, 𝘐𝘤𝘩 𝘭𝘪𝘦𝘣𝘦 𝘥𝘪𝘤𝘩!}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗼𝗱𝗱𝘆𝘀𝗲𝘆𝗱𝘂𝗼](https://github.com/oddyseyduo), [𝗹𝗶𝗾𝘂𝗶𝗱𝘀𝗺𝗼𝗼𝘁𝗵](https://github.com/liquidsmooth),  [𝗱𝗲𝗮𝗱𝗯𝗿𝗶𝗱𝗲𝘄𝗮𝗹𝗸𝗶𝗻𝗴](https://github.com/deadbridewalking) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗣𝗫𝟮𝗜𝘀𝗛𝗲𝗿𝗲](https://github.com/SPX2IsHere) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗔𝘄𝘇𝗲](https://github.com/chemicalshot)
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗼𝗱𝗱𝘆𝘀𝗲𝘆𝗱𝘂𝗼](https://github.com/oddyseyduo), [𝗹𝗶𝗾𝘂𝗶𝗱𝘀𝗺𝗼𝗼𝘁𝗵](https://github.com/liquidsmooth),  [𝗱𝗲𝗮𝗱𝗯𝗿𝗶𝗱𝗲𝘄𝗮𝗹𝗸𝗶𝗻𝗴](https://github.com/deadbridewalking) $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗦𝗣𝗫𝟮𝗜𝘀𝗛𝗲𝗿𝗲](https://github.com/SPX2IsHere) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗔𝘄𝘇𝗲](https://github.com/chemicalshot)
 
 $\color{#e0c9ff}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘧𝘶𝘯𝘯𝘺 𝘢𝘯𝘥 𝘴𝘸𝘦𝘦𝘵 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘢𝘭𝘭, 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘢𝘮𝘢𝘻𝘪𝘯𝘨 𝘢𝘯𝘥 𝘐 𝘭𝘰𝘷𝘦 𝘴𝘱𝘦𝘯𝘥𝘪𝘯𝘨 𝘮𝘺}}$
 $\color{#ccbfff}{\text{ 𝘵𝘪𝘮𝘦 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘸𝘩𝘦𝘯𝘦𝘷𝘦𝘳 𝘐 𝘤𝘢𝘯 𝘢𝘯𝘥 𝘵𝘢𝘭𝘬 𝘢𝘯𝘥 𝘫𝘰𝘬𝘦 𝘢𝘳𝘰𝘶𝘯𝘥 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴, 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘳𝘦𝘢𝘭𝘭𝘺 𝘢𝘳𝘦 𝘢𝘮𝘢𝘻𝘪𝘯𝘨}}$
@@ -355,7 +355,7 @@ $\color{#afa4f5}{\text{𝘱𝘦𝘰𝘱𝘭𝘦, 𝘐'𝘮 𝘴𝘰 𝘩𝘢𝘱
 
 $\color{#8b7ee0}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘢𝘳𝘦 𝘴𝘰 𝘤𝘰𝘰𝘭 𝘯𝘦𝘷𝘦𝘳 𝘥𝘰𝘶𝘣𝘵 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧 :–D}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗟𝟬𝘀𝘁-𝗩𝗲𝗶𝘄](https://github.com/L0st-Veiw), [𝗻𝘆𝗮𝟯𝗮𝗻𝗻𝗶𝗲](https://github.com/nya3annie), [𝗧𝗵𝗲𝗟𝗮𝗯𝘆𝗿𝗶𝗻𝘁𝗵𝗢𝗳𝗟𝗶𝗳𝗲 ](https://github.com/TheLabyrinthOfLife), [𝗗𝗮𝗮𝗲𝗖𝗵𝗿𝗶𝘀𝘁𝗶𝗻𝗲](https://github.com/DaaeChristine) 𝐚𝐧𝐝 [𝗟𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](https://github.com/Lynxcified) 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐏𝐫𝐢𝐦𝐞
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗟𝟬𝘀𝘁-𝗩𝗲𝗶𝘄](https://github.com/L0st-Veiw), [𝗻𝘆𝗮𝟯𝗮𝗻𝗻𝗶𝗲](https://github.com/nya3annie), [𝗧𝗵𝗲𝗟𝗮𝗯𝘆𝗿𝗶𝗻𝘁𝗵𝗢𝗳𝗟𝗶𝗳𝗲 ](https://github.com/TheLabyrinthOfLife), [𝗗𝗮𝗮𝗲𝗖𝗵𝗿𝗶𝘀𝘁𝗶𝗻𝗲](https://github.com/DaaeChristine) 𝐚𝐧𝐝 [𝗟𝘆𝗻𝘅𝗰𝗶𝗳𝗶𝗲𝗱](https://github.com/Lynxcified) 𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐏𝐫𝐢𝐦𝐞
 
 $\color{#e0c9ff}{\text{𝘩.𝘦𝘭𝘭𝘰 𝘮𝘺 𝘢𝘸𝘦𝘴𝘰𝘮𝘦 𝘮𝘪𝘤𝘢𝘴 ᵔ ᵔ 𝘺.𝘰𝘶 𝘢𝘭𝘭 𝘮𝘦𝘢𝘯𝘵 𝘵𝘩𝘦 𝘸𝘰𝘳𝘭𝘥 𝘵𝘰 𝘮𝘦. 𝘦.𝘷𝘦𝘯 𝘪𝘧 𝘪 𝘸𝘢𝘴 𝘢 𝘭𝘪𝘵𝘵𝘭𝘦 𝘥𝘪𝘴𝘵𝘢𝘯𝘵, 𝘱.𝘶𝘵𝘵𝘪𝘯𝘨 𝘵𝘩𝘢𝘵 𝘢𝘴𝘪𝘥𝘦.}}$
 $\color{#ccbfff}{\text{𝘪 𝘵.𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘨𝘶𝘺𝘴 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨 𝘵𝘩𝘦𝘳𝘦 𝘵𝘩𝘦 𝘨𝘰𝘰𝘥 𝘥𝘢𝘺𝘴, 𝘵𝘩𝘦 𝘣𝘢𝘥 𝘥𝘢𝘺𝘴, 𝘢𝘯𝘥 𝘵𝘩𝘦 𝘭𝘪𝘵𝘵𝘭𝘦 𝘮𝘰𝘮𝘦𝘯𝘵𝘴 𝘪𝘯 𝘣𝘦𝘵𝘸𝘦𝘦𝘯.}}$
@@ -368,7 +368,7 @@ $\color{#f6f0ff}{\text{♡︎}}$ [𝗛𝗲𝗮𝗿𝘁𝟬𝗳𝗚𝗼𝗹𝗱](
 $\color{#e0c9ff}{\text{𝘏𝘪 𝘭𝘢𝘥, 𝘐 𝘧𝘦𝘦𝘭 𝘳𝘦𝘢𝘭𝘭𝘺 𝘨𝘭𝘢𝘥 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘺𝘰𝘶 𝘢𝘴 𝘢 𝘧𝘳𝘪𝘦𝘯𝘥. 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘳𝘦𝘢𝘭𝘭𝘺 𝘥𝘦𝘢𝘳 𝘵𝘰 𝘮𝘦 𝘪 𝘮𝘶𝘴𝘵 𝘴𝘢𝘺, 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 (𝘗𝘓𝘈𝘛𝘖𝘕𝘐𝘊𝘈𝘓𝘓𝘠 𝘰𝘧 𝘤𝘰𝘶𝘳𝘴𝘦.) 𝘞𝘩𝘦𝘯𝘦𝘷𝘦𝘳 𝘪 𝘧𝘦𝘦𝘭 𝘥𝘰𝘸𝘯 𝘰𝘳 𝘣𝘢𝘥 𝘢𝘣𝘰𝘶𝘵 𝘴𝘰𝘮𝘦𝘵𝘩𝘪𝘯𝘨 𝘺𝘰𝘶 𝘢𝘭𝘸𝘢𝘺𝘴 𝘵𝘩𝘦𝘳𝘦 𝘵𝘰 𝘤𝘰𝘮𝘧𝘰𝘳𝘵 𝘮𝘦 𝘢𝘯𝘥 𝘣𝘳𝘪𝘨𝘩𝘵 𝘶𝘱 𝘮𝘺 𝘮𝘰𝘰𝘥.}}$
 $\color{#ccbfff}{\text{𝘐 𝘢𝘭𝘸𝘢𝘺𝘴 𝘴𝘪𝘵𝘵𝘪𝘯𝘨 𝘪𝘯 𝘧𝘳𝘰𝘯𝘵 𝘰𝘧 𝘮𝘺 𝘴𝘤𝘳𝘦𝘦𝘯 𝘸𝘢𝘪𝘵𝘪𝘯𝘨 𝘧𝘰𝘳 𝘺𝘰𝘶 𝘵𝘰 𝘣𝘦𝘤𝘢𝘮𝘦 𝘰𝘯𝘭𝘪𝘯𝘦 𝘢𝘴 𝘸𝘦𝘭𝘭. 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘳𝘦𝘢𝘭𝘭𝘺 𝘧𝘶𝘯 𝘵𝘰 𝘵𝘢𝘭𝘬 𝘸𝘪𝘵𝘩 𝘢𝘯𝘥 𝘧𝘶𝘯𝘯𝘺 𝘦𝘩𝘦𝘩𝘦, 𝘺𝘰𝘶 𝘢𝘳𝘦 𝘢𝘮𝘢𝘻𝘪𝘯𝘨 𝘭𝘢𝘥. - 𝘋}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗳𝗶𝘀𝗵𝘆𝘆𝘆𝟯](https://github.com/fishyyy3) [𝘀𝗲𝗮-𝘀𝗵𝗮𝗻𝘁𝘆𝘆𝘆](https://github.com/sea-shantyyy) [𝘄𝗶𝘁𝗵𝗲𝗿𝗶𝗻𝗴𝗽𝗲𝘁𝗮𝗹𝘀](https://github.com/witheringpetals) [𝗧𝗵𝗲𝗥𝗲𝗮𝗹𝗩𝗶𝘃𝗶𝗮𝗻](https://github.com/TheRealVivian) [𝗠𝗔𝗙𝗜𝗔𝗣𝗨𝗣](https://github.com/MAFIAPUP) [𝗲𝗹𝗹𝗶𝗼𝘁-𝗯𝘂𝗶𝗹𝗱𝗲𝗿-𝗳𝗶𝗰𝘁𝗸𝗶𝗻](https://github.com/elliot-builder-fictkin) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐭𝐰𝐨𝐢𝐞}}$
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗳𝗶𝘀𝗵𝘆𝘆𝘆𝟯](https://github.com/fishyyy3) [𝘀𝗲𝗮-𝘀𝗵𝗮𝗻𝘁𝘆𝘆𝘆](https://github.com/sea-shantyyy) [𝘄𝗶𝘁𝗵𝗲𝗿𝗶𝗻𝗴𝗽𝗲𝘁𝗮𝗹𝘀](https://github.com/witheringpetals) [𝗧𝗵𝗲𝗥𝗲𝗮𝗹𝗩𝗶𝘃𝗶𝗮𝗻](https://github.com/TheRealVivian) [𝗠𝗔𝗙𝗜𝗔𝗣𝗨𝗣](https://github.com/MAFIAPUP), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗲𝗹𝗹𝗶𝗼𝘁-𝗯𝘂𝗶𝗹𝗱𝗲𝗿-𝗳𝗶𝗰𝘁𝗸𝗶𝗻](https://github.com/elliot-builder-fictkin) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐭𝐰𝐨𝐢𝐞}}$
 
 $\color{#e0c9ff}{\text{𝘎𝘳ɘɘ𝘵𝘪𝘯𝘨𝘴! 𝘔𝘺 𝘤𝘩𝘦𝘳𝘪𝘴𝘩𝘦𝘥 𝘤𝘰𝘮𝘱𝘢𝘯𝘪𝘰𝘯𝘴, 𝘐 𝘸𝘰𝘶𝘭𝘥 𝘭𝘪𝘬𝘦 𝘵𝘰 𝘵𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨 𝘴𝘶𝘤𝘩 𝘢𝘮𝘢𝘻𝘪𝘯𝘨 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 𝘧𝘰𝘳 𝘮𝘦 𝘢𝘯𝘥 𝘧𝘰𝘳}}$
 $\color{#ccbfff}{\text{𝘦𝘢𝘤𝘩𝘰𝘵𝘩𝘦𝘳. 𝘐 𝘭𝘰𝘷𝘦 𝘢𝘯𝘥 𝘤𝘩𝘦𝘳𝘪𝘴𝘩 𝘦𝘷𝘦𝘳𝘺 𝘴𝘪𝘯𝘨𝘭𝘦 𝘮𝘰𝘮𝘦𝘯𝘵 𝘸𝘦 𝘴𝘱𝘦𝘯𝘥 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳 𝘪𝘯 𝘢𝘯𝘺 𝘸𝘢𝘺! 𝘐 𝘭𝘰𝘷𝘦 𝘴𝘵𝘢𝘺𝘪𝘯𝘨𝘶𝘱 𝘢𝘵 𝘯𝘪𝘨𝘩𝘵 𝘵𝘰 𝘵𝘢𝘭𝘬 𝘢𝘯𝘥}}$
@@ -384,7 +384,7 @@ $\color{#e0c9ff}{\text{𝘩𝘪 𝘴𝘦𝘭𝘧 𝘺𝘰𝘶'𝘳𝘦 𝘴𝘰 
 $\color{#ccbfff}{\text{it is i, the most powerful, strongest being of all}}$
 $\color{#afa4f5}{\text{ponytown command u to bow down to me, peasants}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝘀𝘄𝗲𝗲𝘁𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻](https://github.com/sweetprecision), [𝗮𝗻𝗴𝗲𝗹𝗶𝗰𝗿𝟬𝘁](https://github.com/angelicr0t) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗖𝗵𝗮𝗻𝗰𝗲𝗜𝗻𝗠𝘆𝗕𝗲𝗱](https://github.com/ChanceInMyBed)
+$\color{#f6f0ff}{\text{♡︎}}$ [𝘀𝘄𝗲𝗲𝘁𝗽𝗿𝗲𝗰𝗶𝘀𝗶𝗼𝗻](https://github.com/sweetprecision), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗮𝗻𝗴𝗲𝗹𝗶𝗰𝗿𝟬𝘁](https://github.com/angelicr0t) $\color{#f6f0ff}{\text{𝐛𝐨𝐭𝐡 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝗖𝗵𝗮𝗻𝗰𝗲𝗜𝗻𝗠𝘆𝗕𝗲𝗱](https://github.com/ChanceInMyBed)
 
 $\color{#e0c9ff}{\text{𝘛𝘺 𝘧𝘰𝘳 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘭𝘪𝘨𝘩𝘵𝘦𝘯𝘪𝘯𝘨 𝘶𝘱 𝘮𝘺 𝘮𝘰𝘰𝘥 𝘐’𝘭𝘭 𝘢𝘭𝘸𝘢𝘺 𝘳𝘦𝘮𝘦𝘮𝘣𝘦𝘳 𝘪𝘵 𝘧𝘳𝘰𝘮 𝘺𝘰𝘶 𝘵𝘸𝘰 𝘩𝘦𝘩.}}$
 
@@ -403,19 +403,19 @@ $\color{#e0c9ff}{\text{𝘩𝘪𝘪𝘪𝘩𝘪𝘩𝘪𝘩𝘪𝘪 𝘮𝘦𝘥
 $\color{#ccbfff}{\text{𝘴𝘪𝘣𝘭𝘪𝘯𝘧 𝘢𝘯𝘥 𝘺𝘰𝘶𝘳𝘦 𝘴𝘴𝘰𝘴𝘰 𝘩𝘦𝘭𝘱𝘧𝘶𝘭 𝘢𝘯𝘥 𝘶 𝘮𝘦𝘢𝘯 𝘢𝘭𝘭𝘰𝘵 𝘵𝘰 𝘮 𝘦 𝘰𝘬.ᐣ 𝘶 𝘢𝘭𝘸𝘢𝘺𝘴 𝘩𝘦𝘭𝘱 𝘮𝘦 𝘧𝘦𝘦𝘭 𝘣𝘦𝘵𝘵𝘦𝘳 𝘢𝘯𝘥 𝘮𝘢𝘬𝘦 𝘮𝘺 𝘥𝘢𝘺 𝘣𝘦𝘵𝘵𝘦𝘳}}$
 $\color{#afa4f5}{\text{𝘸𝘩𝘦𝘯𝘦𝘷𝘳 𝘪𝘮 𝘯𝘦𝘳𝘷𝘰𝘶𝘴 𝘰𝘳 𝘥𝘰𝘯𝘵 𝘧𝘦𝘦𝘭 𝘨𝘰𝘰𝘥 𝘰𝘬.ᐣ  ᵔ—ᵔ 𝘭𝘰𝘣𝘷𝘦𝘺𝘰𝘶𝘶𝘶 𝘣𝘪𝘨 𝘣𝘳𝘰 𝘰𝘬 𝘰𝘬 𝘣𝘺𝘺𝘺𝘺𝘺𝘦 ♡︎ ♡︎}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝟬𝗦𝗘𝗩𝗡𝟳](https://github.com/0SEVN7), [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗮𝗻𝟬𝟮](https://github.com/flowersan02), [𝗰𝗼𝗹𝗱𝗶𝗳𝗶𝗲𝗱𝗺𝗰](https://github.com/coldifiedmc), [𝗘𝗻𝗰𝗵𝗮𝗻𝘁𝘆𝘆](https://github.com/Enchantyy), [𝗿𝗼𝗹𝘇𝗮𝗰𝗵](https://github.com/rolzach), [𝗟𝗖𝗕𝟲𝟳](https://github.com/LCB67), [𝗧𝗮𝘀𝘁𝘆𝗥𝗲𝗮𝗹𝗶𝘁𝘆](https://github.com/TastyReality), [𝘀𝗮𝟵𝗮𝗿𝗮𝘁𝗮](https://github.com/sa9arata)
- $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐍𝐨𝐥𝐢}}$ ([𝗩𝗼𝗶𝗱𝗽𝘂𝗽](https://github.com/voidpup))
+$\color{#f6f0ff}{\text{♡︎}}$ [𝟬𝗦𝗘𝗩𝗡𝟳](https://github.com/0SEVN7), [𝗳𝗹𝗼𝘄𝗲𝗿𝘀𝗮𝗻𝟬𝟮](https://github.com/flowersan02), [𝗰𝗼𝗹𝗱𝗶𝗳𝗶𝗲𝗱𝗺𝗰](https://github.com/coldifiedmc), [𝗘𝗻𝗰𝗵𝗮𝗻𝘁𝘆𝘆](https://github.com/Enchantyy), [𝗿𝗼𝗹𝘇𝗮𝗰𝗵](https://github.com/rolzach), [𝗟𝗖𝗕𝟲𝟳](https://github.com/LCB67), [𝗧𝗮𝘀𝘁𝘆𝗥𝗲𝗮𝗹𝗶𝘁𝘆](https://github.com/TastyReality), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝘀𝗮𝟵𝗮𝗿𝗮𝘁𝗮](https://github.com/sa9arata)
+ $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐍𝐨𝐥𝐢}}$ ([𝗩𝗼𝗶𝗱𝗽𝘂𝗽](https://github.com/voidpup))
 
 $\color{#e0c9ff}{\text{𝘛𝘰 𝘮𝘺 𝘣𝘧, 𝘚𝘦𝘷𝘷𝘺: 𝘐 𝘸𝘢𝘯𝘯𝘢 𝘴𝘵𝘢𝘳𝘵 𝘴𝘢𝘺𝘪𝘯𝘨 𝘩𝘰𝘸 𝘮𝘶𝘤𝘩 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶, 𝘦𝘷𝘦𝘯 𝘸𝘩𝘦𝘯 𝘪'𝘮 𝘮𝘢𝘺𝘣𝘦 𝘣𝘢𝘥 𝘢𝘵 𝘴𝘩𝘰𝘸𝘪𝘯𝘨 𝘪𝘵, 𝘺𝘰𝘶 𝘳𝘦𝘢𝘭𝘭𝘺 𝘮𝘢𝘵𝘵𝘦𝘳 𝘵𝘰 𝘮𝘦, 𝘺𝘰𝘶'𝘳𝘦 𝘵𝘩𝘦 𝘧𝘪𝘳𝘴𝘵 𝘱𝘦𝘳𝘴𝘰𝘯 𝘵𝘩𝘢𝘵 𝘪 𝘤𝘢𝘯 𝘵𝘩𝘪𝘯𝘬 𝘢𝘣𝘰𝘶𝘵 𝘸𝘩𝘦𝘯 𝘪'𝘮 𝘸𝘢𝘬𝘪𝘯𝘨 𝘶𝘱.}}$ $\color{#ccbfff}{\text{𝘛𝘩𝘪𝘴 𝘵𝘪𝘮𝘦 𝘴𝘱𝘦𝘯𝘵 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘩𝘢𝘴 𝘣𝘦𝘦𝘯 𝘵𝘩𝘦 𝘣𝘦𝘴𝘵 𝘵𝘩𝘪𝘯𝘨 𝘵𝘩𝘢𝘵 𝘩𝘢𝘴 𝘦𝘷𝘦𝘳 𝘩𝘢𝘱𝘱𝘦𝘯𝘦𝘥 𝘵𝘰 𝘮𝘦. 𝘐 𝘸𝘢𝘯𝘵 𝘺𝘰𝘶 𝘵𝘰 𝘬𝘯𝘰𝘸 𝘵𝘩𝘢𝘵 𝘐 𝘩𝘰𝘱𝘦 𝘧𝘰𝘳 𝘮𝘶𝘤𝘩 𝘮𝘰𝘳𝘦 𝘵𝘪𝘮𝘦 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳, 𝘵𝘪𝘮𝘦 𝘸𝘩𝘦𝘳𝘦 𝘸𝘦 𝘤𝘢𝘯 𝘣𝘦 𝘩𝘢𝘱𝘱𝘺 𝘢𝘯𝘥 𝘴𝘶𝘱𝘱𝘰𝘳𝘵 𝘦𝘢𝘤𝘩 𝘰𝘵𝘩𝘦𝘳, 𝘯𝘰 𝘮𝘢𝘵𝘵𝘦𝘳 𝘸𝘩𝘢𝘵.}}$ $\color{#afa4f5}{\text{𝘐 𝘭𝘰𝘷𝘦 𝘦𝘷𝘦𝘳𝘺𝘵𝘩𝘪𝘯𝘨 𝘢𝘣𝘰𝘶𝘵 𝘺𝘰𝘶: 𝘺𝘰𝘶𝘳 𝘷𝘰𝘪𝘤𝘦, 𝘺𝘰𝘶𝘳 𝘭𝘢𝘶𝘨𝘩, 𝘵𝘩𝘦 𝘸𝘢𝘺 𝘺𝘰𝘶 𝘴𝘱𝘦𝘢𝘬, 𝘢𝘯𝘥 𝘵𝘩𝘦 𝘸𝘢𝘺 𝘺𝘰𝘶 𝘦𝘹𝘱𝘳𝘦𝘴𝘴 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧 𝘢𝘣𝘰𝘶𝘵 𝘵𝘩𝘦 𝘵𝘩𝘪𝘯𝘨𝘴 𝘺𝘰𝘶 𝘭𝘰𝘷𝘦 𝘢𝘯𝘥 𝘦𝘯𝘫𝘰𝘺.}}$ $\color{#8b7ee0}{\text{𝘐 𝘤𝘰𝘶𝘭𝘥 𝘯𝘦𝘷𝘦𝘳 𝘨𝘳𝘰𝘸 𝘵𝘪𝘳𝘦𝘥 𝘰𝘧 𝘵𝘩𝘦 𝘭𝘪𝘵𝘵𝘭𝘦 𝘵𝘩𝘪𝘯𝘨𝘴 𝘺𝘰𝘶 𝘣𝘳𝘪𝘯𝘨 𝘪𝘯𝘵𝘰 𝘮𝘺 𝘭𝘪𝘧𝘦 𝘴𝘪𝘮𝘱𝘭𝘺 𝘣𝘺 𝘣𝘦𝘪𝘯𝘨 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧. 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘵𝘩𝘦 𝘸𝘢𝘳𝘮𝘦𝘴𝘵 𝘭𝘪𝘨𝘩𝘵 𝘪𝘯 𝘮𝘺 𝘭𝘪𝘧𝘦,}}$ $\color{#796cd9}{\text{𝘢𝘯𝘥 𝘐 𝘢𝘮 𝘵𝘩𝘦 𝘭𝘶𝘤𝘬𝘪𝘦𝘴𝘵 𝘱𝘦𝘳𝘴𝘰𝘯 𝘪𝘯 𝘵𝘩𝘦 𝘸𝘰𝘳𝘭𝘥 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘴𝘰𝘮𝘦𝘰𝘯𝘦 𝘭𝘪𝘬𝘦 𝘺𝘰𝘶 𝘢𝘴 𝘮𝘺 𝘣𝘰𝘺𝘧𝘳𝘪𝘦𝘯𝘥. 𝘕𝘦𝘷𝘦𝘳 𝘵𝘩𝘪𝘯𝘬 𝘯𝘦𝘨𝘢𝘵𝘪𝘷𝘦𝘭𝘺 𝘰𝘧 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧; 𝘢𝘯𝘥 𝘪𝘧 𝘺𝘰𝘶 𝘦𝘷𝘦𝘳 𝘥𝘰,}}$ $\color{#655dc7}{\text{𝘱𝘭𝘦𝘢𝘴𝘦 𝘬𝘯𝘰𝘸 𝘵𝘩𝘢𝘵 𝘢𝘴 𝘭𝘰𝘯𝘨 𝘢𝘴 𝘐 𝘭𝘪𝘷𝘦, 𝘐 𝘸𝘪𝘭𝘭 𝘢𝘭𝘸𝘢𝘺𝘴 𝘳𝘦𝘮𝘪𝘯𝘥 𝘺𝘰𝘶 𝘰𝘧 𝘺𝘰𝘶𝘳 𝘵𝘳𝘶𝘦 𝘸𝘰𝘳𝘵𝘩, 𝘰𝘧 𝘩𝘰𝘸 𝘮𝘶𝘤𝘩 𝘺𝘰𝘶 𝘮𝘦𝘢𝘯 𝘢𝘯𝘥 𝘵𝘩𝘢𝘵 𝘺𝘰𝘶 𝘴𝘩𝘰𝘶𝘭𝘥 𝘯𝘦𝘷𝘦𝘳 𝘧𝘦𝘦𝘭 𝘢𝘴𝘩𝘢𝘮𝘦𝘥 𝘰𝘧 𝘸𝘩𝘰 𝘺𝘰𝘶 𝘢𝘳𝘦.}}$ $\color{#524AC0}{\text{𝘐 𝘸𝘪𝘭𝘭 𝘢𝘭𝘸𝘢𝘺𝘴 𝘣𝘦 𝘩𝘦𝘳𝘦 𝘧𝘰𝘳 𝘺𝘰𝘶. 𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘴𝘪𝘮𝘱𝘭𝘺 𝘤𝘰𝘯𝘵𝘪𝘯𝘶𝘪𝘯𝘨 𝘵𝘰 𝘣𝘦 𝘺𝘰𝘶𝘳𝘴𝘦𝘭𝘧, 𝘮𝘺 𝘭𝘰𝘷𝘦.}}$
 
 $\color{#e0c9ff}{\text{𝘛𝘰 𝘮𝘺 𝘧𝘢𝘮𝘪𝘭𝘺: 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘢𝘭𝘭 𝘵𝘩𝘦 𝘣𝘦𝘴𝘵 𝘢𝘯𝘥 𝘴𝘸𝘦𝘦𝘵𝘦𝘴𝘵 𝘱𝘦𝘰𝘱𝘭𝘦 𝘐 𝘩𝘢𝘷𝘦 𝘦𝘷𝘦𝘳 𝘮𝘦𝘵. 𝘠𝘰𝘶 𝘩𝘢𝘷𝘦 𝘧𝘪𝘯𝘢𝘭𝘭𝘺 𝘮𝘢𝘥𝘦 𝘮𝘦 𝘧𝘦𝘦𝘭 𝘭𝘪𝘬𝘦 𝘐 𝘵𝘳𝘶𝘭𝘺 𝘣𝘦𝘭𝘰𝘯𝘨 𝘴𝘰𝘮𝘦𝘸𝘩𝘦𝘳𝘦,}}$ $\color{#ccbfff}{\text{𝘢𝘯𝘥 𝘐 𝘩𝘰𝘱𝘦 𝘺𝘰𝘶 𝘧𝘦𝘦𝘭 𝘫𝘶𝘴𝘵 𝘢𝘴 𝘴𝘦𝘤𝘶𝘳𝘦 𝘸𝘪𝘵𝘩 𝘮𝘦 𝘢𝘴 𝘺𝘰𝘶 𝘮𝘢𝘬𝘦 𝘮𝘦 𝘧𝘦𝘦𝘭. 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘰𝘯𝘦 𝘰𝘧 𝘵𝘩𝘦 𝘣𝘦𝘴𝘵 𝘵𝘩𝘪𝘯𝘨𝘴 𝘵𝘩𝘢𝘵 𝘤𝘰𝘶𝘭𝘥 𝘩𝘢𝘷𝘦 𝘩𝘢𝘱𝘱𝘦𝘯𝘦𝘥 𝘵𝘰 𝘮𝘦 𝘵𝘩𝘪𝘴 𝘺𝘦𝘢𝘳,}}$ $\color{#afa4f5}{\text{𝘢𝘯𝘥 𝘐 𝘢𝘮 𝘴𝘰 𝘩𝘢𝘱𝘱𝘺 𝘵𝘰 𝘣𝘦 𝘦𝘯𝘥𝘪𝘯𝘨 𝘵𝘩𝘦 𝘺𝘦𝘢𝘳 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘣𝘺 𝘮𝘺 𝘴𝘪𝘥𝘦.ᐟ 𝘗𝘭𝘦𝘢𝘴𝘦, 𝘯𝘦𝘷𝘦𝘳 𝘥𝘰𝘶𝘣𝘵 𝘩𝘰𝘸 𝘮𝘶𝘤𝘩 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶, 𝘺𝘰𝘶 𝘢𝘳𝘦 𝘮𝘺 𝘧𝘢𝘮𝘪𝘭𝘺,}}$ $\color{#8b7ee0}{\text{𝘢𝘯𝘥 𝘵𝘩𝘦 𝘢𝘧𝘧𝘦𝘤𝘵𝘪𝘰𝘯 𝘐 𝘩𝘢𝘷𝘦 𝘧𝘰𝘳 𝘦𝘢𝘤𝘩 𝘰𝘧 𝘺𝘰𝘶 𝘸𝘪𝘭𝘭 𝘯𝘦𝘷𝘦𝘳 𝘧𝘢𝘥𝘦. 𝘐 𝘬𝘯𝘰𝘸 𝘐'𝘮 𝘯𝘰𝘵 𝘨𝘳𝘦𝘢𝘵 𝘢𝘵 𝘤𝘰𝘮𝘮𝘶𝘯𝘪𝘤𝘢𝘵𝘪𝘯𝘨 𝘰𝘳 𝘴𝘩𝘰𝘸𝘪𝘯𝘨 𝘮𝘺 𝘢𝘧𝘧𝘦𝘤𝘵𝘪𝘰𝘯, 𝘣𝘶𝘵 𝘐 𝘸𝘢𝘯𝘵 𝘺𝘰𝘶 𝘵𝘰 𝘢𝘭𝘸𝘢𝘺𝘴 𝘬𝘯𝘰𝘸 𝘰𝘯𝘦 𝘵𝘩𝘪𝘯𝘨: 𝘯𝘰 𝘮𝘢𝘵𝘵𝘦𝘳 𝘸𝘩𝘢𝘵 𝘩𝘢𝘱𝘱𝘦𝘯𝘴,}}$ $\color{#796cd9}{\text{𝘐 𝘸𝘪𝘭𝘭 𝘣𝘦 𝘩𝘦𝘳𝘦 𝘵𝘰 𝘴𝘶𝘱𝘱𝘰𝘳𝘵 𝘺𝘰𝘶 𝘢𝘯𝘥 𝘰𝘧𝘧𝘦𝘳 𝘮𝘺 𝘶𝘯𝘤𝘰𝘯𝘥𝘪𝘵𝘪𝘰𝘯𝘢𝘭 𝘭𝘰𝘷𝘦. 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘮𝘺 𝘧𝘢𝘮𝘪𝘭𝘺, 𝘢𝘯𝘥 𝘐 𝘸𝘪𝘭𝘭 𝘯𝘦𝘷𝘦𝘳 𝘢𝘣𝘢𝘯𝘥𝘰𝘯 𝘺𝘰𝘶.ᐟ}}$ $\color{#655dc7}{\text{𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘢𝘭𝘸𝘢𝘺𝘴 𝘮𝘢𝘬𝘪𝘯𝘨 𝘮𝘦 𝘩𝘢𝘱𝘱𝘺 𝘢𝘯𝘥 𝘮𝘢𝘬𝘪𝘯𝘨 𝘮𝘦 𝘭𝘢𝘶𝘨𝘩, 𝘦𝘷𝘦𝘯 𝘰𝘯 𝘵𝘩𝘦 𝘣𝘢𝘥 𝘥𝘢𝘺𝘴.}}$
 
 $\color{#f6f0ff}{\text{♡︎}}$
-[𝘀𝗼𝘂𝗸𝗲𝘆𝗲𝗲𝗲𝗲](https://github.com/soukeyeeee), [𝘄𝗶𝘁𝗰𝗵𝗶𝗻𝗴𝗵𝗼𝘂𝗿𝘅](https://github.com/witchinghourx), [𝗙𝗹𝗮𝘆𝗲𝗱𝗿𝗼𝗰𝗸𝗲𝗿](https://github.com/Flayedrocker), [𝗺𝗲𝗱-𝗰𝗼𝘂𝗿𝗶𝗲𝗿](https://github.com/med-courier), 𝗘𝘁𝗵𝗮𝗻 $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐊𝐮𝐧𝐚}}$ ([𝗧𝗵𝗲𝗟𝗼𝗻𝗴𝗟𝗼𝗻𝗴𝗛𝗼𝗹𝗶𝗱𝗮𝘆](https://github.com/TheLongLongHoliday))
+[𝘀𝗼𝘂𝗸𝗲𝘆𝗲𝗲𝗲𝗲](https://github.com/soukeyeeee), [𝘄𝗶𝘁𝗰𝗵𝗶𝗻𝗴𝗵𝗼𝘂𝗿𝘅](https://github.com/witchinghourx), [𝗙𝗹𝗮𝘆𝗲𝗱𝗿𝗼𝗰𝗸𝗲𝗿](https://github.com/Flayedrocker), [𝗺𝗲𝗱-𝗰𝗼𝘂𝗿𝗶𝗲𝗿](https://github.com/med-courier), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ 𝗘𝘁𝗵𝗮𝗻 $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦 𝐊𝐮𝐧𝐚}}$ ([𝗧𝗵𝗲𝗟𝗼𝗻𝗴𝗟𝗼𝗻𝗴𝗛𝗼𝗹𝗶𝗱𝗮𝘆](https://github.com/TheLongLongHoliday))
 
 $\color{#e0c9ff}{\text{𝘠𝘰𝘶 𝘨𝘶𝘺𝘴 𝘮𝘦𝘢𝘯 𝘢 𝘭𝘰𝘵 𝘵𝘰 𝘮𝘦, 𝘐 𝘭𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘴𝘰 𝘴𝘰 𝘮𝘶𝘤𝘩 <33}}$ $\color{#ccbfff}{\text{𝘪𝘵'𝘴 𝘢𝘭𝘭 𝘴𝘢𝘭𝘮𝘰𝘯, 𝘱𝘦𝘱𝘴𝘪, 𝘵𝘢𝘯𝘨𝘦𝘳𝘪𝘯𝘦𝘴 𝘢𝘯𝘥 𝘪𝘤𝘦 𝘱𝘰𝘱𝘴 𝘸𝘩𝘦𝘯 𝘸𝘦'𝘳𝘦 𝘵𝘰𝘨𝘦𝘵𝘩𝘦𝘳}}$
 
-$\color{#f6f0ff}{\text{♡︎}}$ [𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬](https://github.com/R0DRICK-HEFFLEY) — [𝗱𝗺𝘂𝘁𝘁𝟳](https://github.com/dmutt7) — [𝗯𝗲𝗮𝗻𝗲𝗹𝗹𝗶](https://github.com/beanelli) — [𝗿𝘃𝘀𝘀𝗲𝗜𝗜](https://github.com/rvssell) — [𝗦𝘁𝗮𝗿𝗡𝗲𝗹𝗹𝗶𝟭𝟮𝟮𝟲](https://github.com/StarNelli1226) — [𝗮𝗲𝘁𝗵𝟯𝗿𝗿](https://github.com/aeth3rr) $\color{#f6f0ff}{\text{𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝐋𝐚𝐧𝐝𝐨!](https://github.com/landorable)
+$\color{#f6f0ff}{\text{♡︎}}$ [𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬](https://github.com/R0DRICK-HEFFLEY), [𝗱𝗺𝘂𝘁𝘁𝟳](https://github.com/dmutt7),  [𝗯𝗲𝗮𝗻𝗲𝗹𝗹𝗶](https://github.com/beanelli), [𝗿𝘃𝘀𝘀𝗲𝗜𝗜](https://github.com/rvssell), [𝗦𝘁𝗮𝗿𝗡𝗲𝗹𝗹𝗶𝟭𝟮𝟮𝟲](https://github.com/StarNelli1226), $\color{#f6f0ff}{\text{𝐚𝐧𝐝}}$ [𝗮𝗲𝘁𝗵𝟯𝗿𝗿](https://github.com/aeth3rr) $\color{#f6f0ff}{\text{𝐚𝐥𝐥 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐥𝐞𝐭𝐭𝐞𝐫 𝐟𝐫𝐨𝐦}}$ [𝐋𝐚𝐧𝐝𝐨!](https://github.com/landorable)
 
 $\color{#e0c9ff}{\text{𝘛𝘩𝘦 𝘤𝘰𝘰𝘭𝘦𝘴𝘵 𝘍1 𝘨𝘢𝘯𝘨! 𝘓𝘰𝘷𝘦 𝘺𝘰𝘶 𝘢𝘭𝘭 𝘣𝘶𝘥𝘥𝘪𝘦𝘴! ♡}}$
 
